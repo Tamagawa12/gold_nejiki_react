@@ -1,0 +1,107 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/*-------my app--------------*/
+.title {
+  background-color: #ffd6e8; /* パステルピンク */
+  padding: 16px 24px;          /* 文字まわりの余白 */
+  border-radius: 16px;         /* 角を丸くする */
+  /*display: inline-block;       /* 背景を文字サイズに合わせる */
+}
+/*---------------------------*/
+
+.pastel_p {
+  /*background-color: #ffd6e8; /* パステルピンク */
+  padding: 16px 24px;          /* 文字まわりの余白 */
+  border-radius: 16px;         /* 角を丸くする */
+  font-size: 50px;
+  /*display: inline-block;       /* 背景を文字サイズに合わせる */
+} 
+
+.pastel_g {
+  background-color: #d6ffe4; /* パステルピンク */
+  padding: 16px 24px;          /* 文字まわりの余白 */
+  border-radius: 16px;         /* 角を丸くする */
+  /*display: inline-block;       /* 背景を文字サイズに合わせる */
+}
+
+.pastel_b {
+  background-color: #d6f5ff; /* パステルピンク */
+  padding: 16px 24px;          /* 文字まわりの余白 */
+  border-radius: 16px;         /* 角を丸くする */
+  /*display: inline-block;       /* 背景を文字サイズに合わせる */
+}
+
+.buck_gruond_gray {
+  background-color: #F2F2F2; /* グレー */
+  padding: 16px 24px;          /* 文字まわりの余白 */
+  border-radius: 16px;         /* 角を丸くする */
+  display: flex;
+  gap: 50px;
+  /*display: inline-block;       /* 背景を文字サイズに合わせる */
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+table {
+  border-collapse: collapse;
+}
+
+th {
+  padding: 12px 50px;
+  border: 1px solid #000000;
+  background-color: #f2f2f2;
+}
+
+td {
+  padding: 12px 50px;
+  border: 1px solid #000000;
+}
+
+/*デフォルト*/
+/* 
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
